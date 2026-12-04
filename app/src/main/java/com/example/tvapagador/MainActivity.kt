@@ -63,7 +63,7 @@ class MainActivity : Activity() {
         }
 
         search = EditText(this).apply {
-            hint = "Buscar tele (marca)..."
+            this.hint = "Buscar tele (marca)..."
             setHintTextColor(0xFF6B7785.toInt())
             setTextColor(0xFFFFFFFF.toInt())
             setSingleLine()
